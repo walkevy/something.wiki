@@ -1,0 +1,1 @@
+![](https://solitaired.com/images/favicons/card-tableau.png)
